@@ -51,7 +51,6 @@ jobs:
         run: |
           R -e 'devtools::build_readme()'
           R -e 'devtools::document()'
-          R -e 'pkgdown::build_favicons()'
           R -e 'pkgdown::build_site_github_pages(dest_dir = "public", install = TRUE)'
 
       # Upload the built site as the GitHub Pages artifact
