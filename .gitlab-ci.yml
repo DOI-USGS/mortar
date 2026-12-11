@@ -22,7 +22,6 @@ pages:
     - R -e 'install.packages(c("devtools", "pkgdown", "R.utils", "R.methodsS3", "R.oo"))'
     - R -e 'devtools::build_readme()'
     - R -e 'devtools::document()'
-    - R -e 'pkgdown::build_favicons()'
     - R -e 'pkgdown::build_site_github_pages(dest_dir = "public", install = TRUE)'
     - echo "Deploying pkgdown site to GitLab Pages"
   artifacts:
