@@ -1,3 +1,7 @@
+mortar 0.4.1
+===========
+- Update GitHub Actions version tags to hashes to improve security.
+
 mortar 0.4.0
 ===========
 - Switch website build and hosting from GitLab to GitHub.
